@@ -1,0 +1,69 @@
+# PetStore - AI Crawler Information
+
+## About This Site
+
+PetStore is an online pet supply store offering food, toys, and accessories for cats, dogs, fish, and hamsters.
+
+**Features:** AI-powered chatbot shopping assistant
+
+## Site Structure
+
+- Homepage: /
+- Contact: /contact
+- Products: /products/{product-id}
+- AI Chatbot: Available on all pages (bottom right corner)
+
+## AI Chatbot
+
+Our chatbot assistant can help with:
+- Product recommendations based on pet needs
+- Answering questions about specific products
+- Finding products by category or pet type
+- Adding items directly to cart
+
+## Available Products (20 items)
+
+### Cat Products
+- royal-canin-senior-cat
+- hills-science-senior-cat  
+- purina-grain-free-cat
+- whiskas-kitten-food
+- cat-feather-wand
+- cat-scratching-post
+
+### Dog Products
+- royal-canin-puppy-food
+- pedigree-adult-dog-food
+- hills-senior-dog-food
+- baker-grain-free-dog
+- kong-dog-toy-classic
+- dog-rope-toy
+
+### Fish Products
+- tetra-tropical-flakes
+- aqualife-goldfish-pellets
+- aquarium-led-light
+- aquarium-filter-pump
+
+### Hamster Products
+- vitakraft-hamster-food
+- supreme-hamster-muesli
+- hamster-exercise-wheel
+- hamster-hideout-house
+
+## API Endpoints
+
+Base URL: /api
+
+- GET /api/products - List all products
+- GET /api/products/{id} - Get specific product
+- POST /api/chat - AI chatbot endpoint
+
+## Sitemap
+
+- Standard sitemap: /sitemap.xml
+- Robots file: /robots.txt
+
+## Contact
+
+support@petstore.com
